@@ -4,4 +4,4 @@ Deuxième travail du cours d'algorithmes et structures de données
 - Implémentation de la structure de donnée graphe
 - Implémentation des algorithmes Dijkstra et Kosaraju
 
-Note obtenu : 100%
+Résultat obtenu : 100%
